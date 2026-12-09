@@ -25,4 +25,4 @@ Professional experience
   * Aalto University, Finland
   * Advisor: Prof. Visa Koivunen
 
-Full CV   : "/files/cv.pdf"
+[Download Full CV (PDF)]({{ base_path }}/files/cv.pdf)
